@@ -2,3 +2,18 @@
     margin: 0;
     padding: 0;
 }
+
+body {
+    background-color: #ffdad9;
+}
+
+header {
+    background-color: #f0f8ff;
+    padding: 0 700px;
+}
+
+.nav__ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
