@@ -1,24 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Linkedin</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta author="Bruno Candido,Gustavo Tuma">
+  <link rel="stylesheet" href="style.css" />
+  <title>Linkedin</title>
 </head>
+
 <body>
-    <div class="container">
-        <header class="header">
-            <nav class="header-nav">
-                <ul class="nav__ul">
-                    <li class="li-icones"><img src="/imgs/icons/iconeLinkedin.png" alt="ícone Linkedin"></li>
-                    <li class="li-icones"><img src="/imgs/icons/iconeLupa.png" alt="ícone Lupa"> <input type="text" placeholder="Pesquisar"></li>
-                    <li class="li-icones"><img src="/imgs/icons/home.png" alt="ícone home"></li>
-                    <li class="li-icones"><img src="/imgs/icons/groups.png" alt="ícone groups"></li>
-                    <li class="li-icones"><img src="/imgs/icons/work.png" alt="ícone work"></li>
-                </ul>
-            </nav>
-        </header>   
+  <header class="header">
+    <nav class="header-nav">
+      <ul class="nav__ul">
+        <li class="li-icones ">
+          <img src="/imgs/icons/iconeLinkedin.png" alt="ícone Linkedin" />
+        </li>
+        <li class="li-icones li__pesquisa">
+          <img class="icones" class="icone_lupa" src="/imgs/icons/iconeLupa.png" alt="ícone Lupa" />
+          <input type="text" placeholder="Pesquisar" />
+        </li>
+        <li class="li-icones"><img class="icones" src="/imgs/icons/home.png" alt="ícone home" /></li>
+        <li class="li-icones"><img class="icones" src="/imgs/icons/groups.png" alt="ícone groups" /></li>
+        <li class="li-icones"><img class="icones" src="/imgs/icons/work.png" alt="ícone work" /></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="card">
+    <div class="banner"></div>
+
+    <img src="/imgs/yoMuySorridente.png" alt="Foto de Gustavo Tuma Balasteghin" class="foto-perfil" />
+
+    <div class="info-perfil">
+      <h1>Gustavo Tuma Balasteghin</h1>
+
+      <h2>Estudante de Análise e Desenvolvimento de Sistemas</h2>
+
+      <p class="localizacao">Curitiba, Paraná, Brasil</p>
+
+      <p class="conexoes">500+ conexões</p>
+
+      <div class="botoes">
+        <button class="btn-azul">Tenho interesse</button>
+
+        <button class="btn-branco">Adicionar seção</button>
+      </div>
     </div>
+  </section>
+
+  <section class="sobre card">
+    <h2 class="sobre-h2">Sobre</h2>
+    <p class="sobre-p">
+      Senior Software Engineer com mais de 13 anos de experiência, especializado no ecossistema Android Nativo (Java)
+      e na integração de baixo nível com hardwares complexos. Tenho forte atuação no setor de meios de pagamento
+      (SmartPOS), automação industrial e IoT, construindo pontes robustas e seguras entre o software e o mundo físico.
+      Minha trajetória técnica é focada na arquitetura e sustentação de soluções críticas e sistemas legados. Possuo
+      experiência consolidada no consumo de interfaces AIDL, engenharia reversa de SDKs proprietários para análise de
+      comportamentos não documentados e criação de arquiteturas de testes para validação de periféricos acoplados
+      (impressoras térmicas, leitores ópticos e sensores). Além da atuação corporativa técnica, possuo forte veia de
+      Liderança e Produto: - Tech Lead & Mentor: 8 anos de experiência como Professor Universitário de Engenharia e
+      TI, traduzindo necessidades de negócio em arquiteturas técnicas eficientes e liderando equipes de alto
+      desempenho. - Visão Holística (Product Engineer): Como empreendedor e desenvolvedor Fullstack, fundei e gerencio
+      um SaaS (Laravel/Vue) há mais de 3 anos, atuando desde a concepção da infraestrutura escalável até a experiência
+      do usuário final. Sou movido por resolver problemas complexos de infraestrutura e integração, garantindo
+      estabilidade operacional para milhares de dispositivos em campo, sempre com foco em escalabilidade e excelência
+      técnica. Stack Principal: Android Nativo (Java) • SmartPOS • Integração de Hardware (BLE, AIDL) • Engenharia
+      Reversa • Tech Leadership & Mentoring • PHP/Laravel.
+    </p>
+  </section>
+
+  <section class="experiencia card">
+    <h2 class="experiencia-h2">Experiência</h2>
+    <div class="experiencia-cargo">
+      <img class="experiencia-logo" src="/imgs/icons/iconeLinkedin.png" alt="" />
+      <div class="experiencia-text">
+        <p class="experiencia-p">
+          <strong style="font-size: 25px;">
+            Co-fundador e Engenheiro Fullstack <br>
+          </strong>
+          SaaS Jurídico LegalTech (Confidencial) · Temporário <br>
+        </p>
+        <p class="experiencia-p2 experiencia-p">
+          fev de 2021 - o momento · 5 anos 4 meses <br>
+          Umuarama, Paraná, Brasil · Remoto
+        </p>
+        <br>
+        <p class="experiencia-p experiencia-p3">
+          💎Android Nativo, Desenvolvimento Android e mais 3 competências
+        </p>
+      </div>
+    </div>
+  </section>
 </body>
+
 </html>
